@@ -5,32 +5,187 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nudgely — Privacy Policy</title>
 <meta name="description" content="How Nudgely, the habit tracker, handles your data on Android and iPhone.">
-<link rel="stylesheet" href="../style.css">
+<meta name="theme-color" content="#F4EFE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/apps/nudgely.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4EFE7; --ink:#1C1A17; --muted:#6B645B; --card:#FFFFFF; --line:#E6DED2; --soft:#EDE6DA;
+  --accent:#F2712D; --accent-ink:#B8481A; --accent-soft:#FDE7DA;
+  --sky:#3B8FE5; --teal:#14A39A; --rose:#E0468A;
+  --shadow:0 1px 2px rgba(28,26,23,.04),0 8px 24px -12px rgba(28,26,23,.12);
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#141210; --ink:#F4EFE7; --muted:#A79F94; --card:#1F1C19; --line:#322D28; --soft:#2A2622;
+    --accent:#FF8A4C; --accent-ink:#FF9E6A; --accent-soft:#3A2418;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px -14px rgba(0,0,0,.6);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--accent-ink);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2.5px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+
+/* Top bar */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 0}
+.brand{display:flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font:700 19px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.01em}
+.brand img{width:40px;height:40px;border-radius:11px;box-shadow:var(--shadow)}
+.top nav{display:flex;gap:4px}
+.top nav a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px}
+.top nav a:hover{background:var(--soft);color:var(--ink)}
+.top nav a[aria-current]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+@media (max-width:420px){.top nav a{padding:8px 10px;font-size:14px}.brand span{display:none}}
+
+/* Hero */
+.hero{padding:44px 0 34px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:var(--accent-ink);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font:800 clamp(42px,7vw,72px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.035em;margin:20px 0 16px}
+h1 span{color:var(--accent)}
+.lede{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:640px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.meta span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500;color:var(--muted)}
+
+/* Summary tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:8px 0 56px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.tile .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;margin-bottom:14px;color:#fff}
+.tile .ic svg{width:22px;height:22px}
+.tile h3{font:700 18px/1.25 "Bricolage Grotesque",sans-serif;margin:0 0 6px;letter-spacing:-.01em}
+.tile p{margin:0;font-size:15px;line-height:1.5;color:var(--muted)}
+@media (max-width:900px){.tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.tiles{grid-template-columns:1fr}}
+
+/* Layout: contents + body */
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;align-items:start}
+.toc{position:sticky;top:24px}
+.toc p{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px 12px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:10px;color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;padding:7px 12px;border-radius:10px;line-height:1.35}
+.toc a b{font-variant-numeric:tabular-nums;color:var(--muted);opacity:.55;font-weight:700;min-width:18px}
+.toc a:hover{background:var(--soft);color:var(--ink)}
+.toc a.on{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.toc a.on b{color:var(--accent);opacity:1}
+@media (max-width:900px){.layout{grid-template-columns:1fr}.toc{display:none}}
+
+/* Sections */
+section{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px 34px;margin-bottom:16px;box-shadow:var(--shadow)}
+section h2{display:flex;align-items:center;gap:14px;font:700 24px/1.2 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;margin:0 0 14px}
+section h2 .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center;font-size:16px;font-weight:800}
+section p{margin:0 0 14px}
+section p:last-child,section ul:last-child{margin-bottom:0}
+section ul{margin:0 0 14px;padding:0;list-style:none}
+section li{position:relative;padding-left:24px;margin:10px 0}
+section li::before{content:"";position:absolute;left:4px;top:.62em;width:8px;height:8px;border-radius:3px;background:var(--accent);transform:rotate(45deg)}
+em{font-style:normal;font-weight:600;background:var(--soft);padding:1px 7px;border-radius:6px;font-size:.94em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+strong{font-weight:700}
+@media (max-width:520px){section{padding:24px 20px;border-radius:20px}section h2{font-size:21px}}
+
+/* Contact */
+.contact{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;background:var(--ink);color:var(--bg);border-radius:24px;padding:30px 34px;margin:32px 0 0}
+.contact h2{font:700 26px/1.2 "Bricolage Grotesque",sans-serif;margin:0 0 4px;letter-spacing:-.02em}
+.contact p{margin:0;opacity:.72}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px;white-space:nowrap}
+.btn:hover{filter:brightness(1.06)}
+@media (prefers-color-scheme:dark){.contact{background:var(--card);color:var(--ink);border:1px solid var(--line)}.btn{color:#1C1A17}}
+@media (max-width:520px){.contact{padding:24px 20px}}
+
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted);font-size:14px;padding:40px 0 56px}
+footer nav{display:flex;gap:20px}
+footer a{color:var(--muted);text-decoration:none;font-weight:500}
+footer a:hover{color:var(--ink)}
+</style>
 </head>
 <body>
-<main>
-<header><div class="logo">N</div><a href="./">Nudgely</a></header>
+<div class="wrap">
 
-<h1>Privacy Policy</h1>
-<p class="muted">Last updated: 27 November 2026 · Applies to Nudgely on Android and on iPhone / iPad</p>
+<header class="top">
+  <a class="brand" href="./"><img src="../assets/apps/nudgely.png" alt="" width="40" height="40"><span>Nudgely</span></a>
+  <nav aria-label="Nudgely pages">
+    <a href="./">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html" aria-current="page">Privacy</a>
+  </nav>
+</header>
 
-<div class="card">
-<strong>In short:</strong> your habits, check-ins, notes and settings stay on your device. Nudgely has no
-account and no servers of its own, so we never receive them. The free version shows ads from Google AdMob,
-which collects some device data to show and measure those ads. Nudgely Pro has no ads.
+<div class="hero">
+  <span class="pill"><i></i>Privacy Policy</span>
+  <h1>Your habits stay <span>yours.</span></h1>
+  <p class="lede">Your habits, check-ins, notes and settings stay on your device. Nudgely has no account and no
+  servers of its own, so we never receive them.</p>
+  <div class="meta">
+    <span>Last updated: 22 December 2026</span>
+    <span>Android</span>
+    <span>iPhone &amp; iPad</span>
+  </div>
 </div>
 
-<h2>1. Who we are</h2>
-<p>Nudgely is made by GlitchFox. Questions about this policy or your data:
-<a href="mailto:hafizmuhammadqasim306@gmail.com">hafizmuhammadqasim306@gmail.com</a>.</p>
+<div class="tiles">
+  <div class="tile">
+    <div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18h3"/></svg></div>
+    <h3>On your device</h3>
+    <p>Everything you enter is stored only on your phone or tablet.</p>
+  </div>
+  <div class="tile">
+    <div class="ic" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M3 3l18 18"/></svg></div>
+    <h3>No account</h3>
+    <p>No sign-up and no servers. We cannot see, sell or share your data.</p>
+  </div>
+  <div class="tile">
+    <div class="ic" style="background:var(--accent)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M7 14l2-4 2 4M7.7 12.6h2.6M14 10v4h1.5a2 2 0 0 0 0-4z"/></svg></div>
+    <h3>Ads in free version</h3>
+    <p>Google AdMob collects some device data to show and measure ads.</p>
+  </div>
+  <div class="tile">
+    <div class="ic" style="background:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 16.6 6.7 19.5l1.1-6L3.4 9.3l6-.8z"/></svg></div>
+    <h3>Pro has no ads</h3>
+    <p>Buying Nudgely Pro removes ads completely.</p>
+  </div>
+</div>
 
-<h2>2. What stays on your device</h2>
+<div class="layout">
+<aside class="toc" aria-label="Contents">
+  <p>Contents</p>
+  <ol>
+    <li><a href="#who"><b>1</b>Who we are</a></li>
+    <li><a href="#device"><b>2</b>What stays on your device</a></li>
+    <li><a href="#backups"><b>3</b>Backups and exports</a></li>
+    <li><a href="#ads"><b>4</b>Advertising</a></li>
+    <li><a href="#choices"><b>5</b>Your ad choices</a></li>
+    <li><a href="#purchases"><b>6</b>Purchases</a></li>
+    <li><a href="#permissions"><b>7</b>Notifications and permissions</a></li>
+    <li><a href="#children"><b>8</b>Children</a></li>
+    <li><a href="#deleting"><b>9</b>Keeping and deleting data</a></li>
+    <li><a href="#rights"><b>10</b>Your rights</a></li>
+    <li><a href="#changes"><b>11</b>Changes to this policy</a></li>
+  </ol>
+</aside>
+
+<main>
+<section id="who">
+<h2><span class="n">1</span>Who we are</h2>
+<p>Nudgely is made by GlitchFox. Questions about this policy or your data:
+<a href="mailto:hello@glitchfox.co?subject=Nudgely%20privacy">hello@glitchfox.co</a>.</p>
+</section>
+
+<section id="device">
+<h2><span class="n">2</span>What stays on your device</h2>
 <p>Everything you put into Nudgely — habit names, icons and colours, check-ins, counts and timer minutes,
 notes, moods, reminders and settings — is stored only on your phone or tablet. On iPhone and iPad it is shared
 with Nudgely's own Home Screen and Lock Screen widgets on the same device. We have no servers that receive it,
 and we cannot see, sell or share it.</p>
+</section>
 
-<h2>3. Backups and exports</h2>
+<section id="backups">
+<h2><span class="n">3</span>Backups and exports</h2>
 <ul>
 <li><strong>Export</strong> (CSV or JSON) and <strong>encrypted backup</strong> (Pro) create a file that you save
 wherever you choose. A backup is locked with your passphrase; without it the file can't be read, by us or anyone else.</li>
@@ -38,8 +193,10 @@ wherever you choose. A backup is locked with your passphrase; without it the fil
 account, and <strong>iCloud Backup</strong> on iPhone/iPad copies it to your iCloud account. This is done by Google
 or Apple under their terms, and you can turn it off in your device settings.</li>
 </ul>
+</section>
 
-<h2>4. Advertising (free version)</h2>
+<section id="ads">
+<h2><span class="n">4</span>Advertising (free version)</h2>
 <p>The free version shows small banner ads from <strong>Google AdMob</strong>. To show and measure ads and to
 prevent fraud, Google's software may collect:</p>
 <ul>
@@ -51,8 +208,10 @@ prevent fraud, Google's software may collect:</p>
 <p>Google handles this data under its own policy:
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.
 We do not receive it in a form that identifies you.</p>
+</section>
 
-<h2>5. Your ad choices</h2>
+<section id="choices">
+<h2><span class="n">5</span>Your ad choices</h2>
 <ul>
 <li>In the EEA, the UK and Switzerland, and wherever the law requires it, Nudgely asks for your consent with
 Google's consent form before any ads load. You can change your choice at any time in
@@ -62,14 +221,18 @@ Google's consent form before any ads load. You can change your choice at any tim
 your device settings.</li>
 <li>Buying Nudgely Pro removes ads completely.</li>
 </ul>
+</section>
 
-<h2>6. Purchases</h2>
+<section id="purchases">
+<h2><span class="n">6</span>Purchases</h2>
 <p>Nudgely Pro (a one-time purchase or a yearly subscription) is sold through <strong>Google Play</strong> on Android
 and the <strong>App Store</strong> on iPhone/iPad. They process the payment; we never see your card details or
 payment information. The app only checks with Google or Apple whether you own Pro. Subscriptions are managed and
 cancelled in your Google Play or Apple account settings.</p>
+</section>
 
-<h2>7. Notifications and permissions</h2>
+<section id="permissions">
+<h2><span class="n">7</span>Notifications and permissions</h2>
 <ul>
 <li><strong>Notifications</strong> — for the reminders you set and the optional evening nudge. Nudgely only asks
 when you turn a reminder on.</li>
@@ -78,27 +241,68 @@ your phone restarts, and network access for ads and purchases.</li>
 <li><strong>iPhone only:</strong> a Lock Screen timer (Live Activity) while a habit timer is running.</li>
 </ul>
 <p>Nudgely does not use your contacts, photos, camera, microphone or precise location.</p>
+</section>
 
-<h2>8. Children</h2>
+<section id="children">
+<h2><span class="n">8</span>Children</h2>
 <p>Nudgely is not directed at children under 13, and we do not knowingly collect data from them. Ads are limited to
 content suitable for general audiences.</p>
+</section>
 
-<h2>9. Keeping and deleting your data</h2>
+<section id="deleting">
+<h2><span class="n">9</span>Keeping and deleting your data</h2>
 <p>Your Nudgely data stays on your device until you delete it. You can delete a habit (and its history) in the app,
 or remove everything by uninstalling Nudgely. Data collected by Google for ads is kept and deleted under Google's
 policies.</p>
+</section>
 
-<h2>10. Your rights</h2>
+<section id="rights">
+<h2><span class="n">10</span>Your rights</h2>
 <p>Depending on where you live (for example under the GDPR, UK GDPR or California law), you may have the right to
 access, correct or delete personal data, or to object to its use. Because we hold no personal data about you, most
 requests are handled on your device; for anything else, or for ad data, contact us at
-<a href="mailto:hafizmuhammadqasim306@gmail.com">hafizmuhammadqasim306@gmail.com</a> or use Google's tools linked above.</p>
+<a href="mailto:hello@glitchfox.co?subject=Nudgely%20privacy">hello@glitchfox.co</a> or use Google's tools linked above.</p>
+</section>
 
-<h2>11. Changes to this policy</h2>
+<section id="changes">
+<h2><span class="n">11</span>Changes to this policy</h2>
 <p>If this policy changes, we'll update this page and the date at the top. Significant changes will also be
 mentioned in the app's update notes.</p>
+</section>
 
-<footer><a href="./">Nudgely</a><a href="support.html">Support</a></footer>
+<div class="contact">
+  <div>
+    <h2>Questions about your data?</h2>
+    <p>Write to us. We usually reply within 2 working days.</p>
+  </div>
+  <a class="btn" href="mailto:hello@glitchfox.co?subject=Nudgely%20privacy">hello@glitchfox.co <span aria-hidden="true">→</span></a>
+</div>
 </main>
+</div>
+
+<footer>
+  <span>© 2026 GlitchFox · Nudgely</span>
+  <nav aria-label="Footer">
+    <a href="./">Nudgely</a>
+    <a href="support.html">Support</a>
+    <a href="../">GlitchFox</a>
+  </nav>
+</footer>
+
+</div>
+<script>
+// Highlight the section being read in the contents list.
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.toc a'));
+  if(!('IntersectionObserver' in window)||!links.length)return;
+  var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a});
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});byId[e.target.id].classList.add('on')}
+    });
+  },{rootMargin:'-20% 0px -70% 0px'});
+  document.querySelectorAll('main section[id]').forEach(function(s){io.observe(s)});
+})();
+</script>
 </body>
 </html>
