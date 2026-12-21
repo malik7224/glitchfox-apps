@@ -4,19 +4,139 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nudgely — Daily Habit Tracker</title>
-<meta name="description" content="Nudgely: small days, big streaks. A calm habit tracker for Android and iPhone.">
-<link rel="stylesheet" href="../style.css">
+<meta name="description" content="Nudgely: small days, big streaks. A calm habit tracker for Android and iPhone. Check in from your Home Screen, no account needed.">
+<meta property="og:title" content="Nudgely — Daily Habit Tracker">
+<meta property="og:description" content="Small days. Big streaks. A calm habit tracker for Android and iPhone.">
+<meta property="og:image" content="https://glitchfox.co/assets/nudgely/shot-1.jpg">
+<meta name="theme-color" content="#F4EFE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/apps/nudgely.png">
+<link rel="apple-touch-icon" href="../assets/apps/nudgely.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nudgely.css">
 </head>
 <body>
-<main>
-<header><div class="logo">N</div><a href="./">Nudgely</a></header>
-<h1>Small days. Big streaks.</h1>
-<p>Nudgely is a calm habit tracker that lives on your Home Screen. Tick off a habit in one tap, watch your streak
-grow, and see your whole year fill in. No account, and your habits stay on your phone.</p>
-<div class="card">
-<a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="./"><img src="../assets/apps/nudgely.png" alt="" width="40" height="40"><span>Nudgely</span></a>
+  <nav aria-label="Nudgely pages">
+    <a href="./" aria-current="page">Home</a>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
+
+<div class="home-hero">
+  <div>
+    <span class="pill"><i></i>Habit tracker</span>
+    <h1>Small days. <span style="color:var(--accent)">Big streaks.</span></h1>
+    <p class="lede">Nudgely is a calm habit tracker that lives on your Home Screen. Tick off a habit in one tap,
+    watch your streak grow, and see your whole year fill in. No account, and your habits stay on your phone.</p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/app/nudgely-daily-habit-tracker/id6839581942" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.73c-.02-2.3 1.88-3.41 1.97-3.46-1.07-1.570-2.74-1.78-3.33-1.8-1.420-.14-2.77.84-3.49.84-.72 0-1.83-.82-3.01-.8-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.59-.75 2.99-.75 1.39 0 1.79.75 3.01.72 1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.240-2.53 1.26-2.6-.03-.01-2.42-.93-2.45-3.710zM14.08 5.98c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg>
+        <span><small>Download on the</small><b>App Store</b></span>
+      </a>
+      <span class="store soon" aria-label="Google Play: coming soon">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.2 2.6c-.25.26-.4.67-.4 1.2v16.4c0 .53.15.94.4 1.2l.06.06L13.4 12.3v-.2L4.26 2.54l-.06.06zM16.45 15.36l-3.05-3.06v-.2l3.05-3.06.07.04 3.62 2.06c1.03.58 1.03 1.54 0 2.13l-3.62 2.05-.07.04zM16.52 15.32L13.4 12.2l-9.2 9.2c.34.36.9.4 1.53.05l10.79-6.13M16.52 9.08L5.73 2.95c-.63-.36-1.19-.31-1.53.05l9.2 9.2 3.12-3.12z"/></svg>
+        <span><small>Coming soon to</small><b>Google Play</b></span>
+      </span>
+    </div>
+  </div>
+  <div class="hero-shot">
+    <div class="phone"><img src="../assets/work/nudgely.jpg" alt="Nudgely's Today screen: 3 of 6 habits done, a week strip and habit tiles" width="720" height="1302"></div>
+    <div class="badge"><b>62</b>day streak 🔥</div>
+  </div>
 </div>
-<footer>Made by GlitchFox</footer>
-</main>
+
+<div class="block">
+  <p class="kicker">What you get</p>
+  <h2 class="h2">Built to keep you going.</h2>
+  <p class="lede">Everything you need to build a habit, and nothing that gets in the way.</p>
+  <div class="features">
+    <div class="feature">
+      <div class="ic" style="background:var(--accent)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M14.5 17.5l2 2 4-4"/></svg></div>
+      <h3>Check in from your Home Screen</h3>
+      <p>Widgets show today's checklist and your streak. Tap to check in without opening the app.</p>
+    </div>
+    <div class="feature">
+      <div class="ic" style="background:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-6.6 0-3.1-2-5.4-3.6-7.2-.4 1.6-1.3 2.6-2.4 3C13.3 7.6 11.6 4.5 9 2c.2 3-1.6 5-3 6.8C4.8 10.4 5 12 5 15.4 5 19.3 8 22 12 22z"/></svg></div>
+      <h3>Streaks that feel good</h3>
+      <p>Huge streak numbers, milestones to aim for, and personal best badges.</p>
+    </div>
+    <div class="feature">
+      <div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M7.5 13h.01M12 13h.01M16.5 13h.01M7.5 17h.01M12 17h.01"/></svg></div>
+      <h3>See your year fill in</h3>
+      <p>A month calendar and a 12-month heatmap for every habit.</p>
+    </div>
+    <div class="feature">
+      <div class="ic" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></div>
+      <h3>Habits your way</h3>
+      <p>Daily, weekly or on set days. Yes/no, count goals, or time goals with a built-in timer.</p>
+    </div>
+    <div class="feature">
+      <div class="ic" style="background:#E9B10E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg></div>
+      <h3>Reminders that help</h3>
+      <p>A reminder for each habit, with a "Done" button right in the notification.</p>
+    </div>
+    <div class="feature">
+      <div class="ic" style="background:#3FA35B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+      <h3>Insights</h3>
+      <p>Your consistency score, best day of the week, and how each habit is going.</p>
+    </div>
+  </div>
+</div>
+
+<div class="block">
+  <p class="kicker">Take a look</p>
+  <h2 class="h2">Calm, colourful, yours.</h2>
+  <div class="gallery" tabindex="0" aria-label="Nudgely screenshots, scroll sideways">
+    <img src="../assets/nudgely/shot-2.jpg" alt="Watch your streak grow" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-3.jpg" alt="See your year fill in" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-4.jpg" alt="Check in from your home screen" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-5.jpg" alt="Know when you show up best" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-6.jpg" alt="Every habit, your way" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-7.jpg" alt="Easy on the eyes at night" width="540" height="960" loading="lazy">
+    <img src="../assets/nudgely/shot-8.jpg" alt="No account. No sign-up." width="540" height="960" loading="lazy">
+  </div>
+</div>
+
+<div class="block">
+  <div class="private">
+    <div>
+      <p class="kicker" style="color:var(--accent)">Private by design</p>
+      <h2 class="h2">Your habits never leave your phone.</h2>
+      <p>No account and no servers of our own. Read the full <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+    <ul>
+      <li><i>✓</i>No account, no sign-up</li>
+      <li><i>✓</i>Habits stored only on your device</li>
+      <li><i>✓</i>Export to CSV or JSON any time</li>
+      <li><i>✓</i>Encrypted backups with Pro</li>
+    </ul>
+  </div>
+</div>
+
+<div class="contact">
+  <div>
+    <h2>Need a hand?</h2>
+    <p>See common questions, or write to us. We usually reply within 2 working days.</p>
+  </div>
+  <a class="btn" href="support.html">Get support <span aria-hidden="true">→</span></a>
+</div>
+
+<footer>
+  <span>© 2026 GlitchFox · Nudgely</span>
+  <nav aria-label="Footer">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../">GlitchFox</a>
+  </nav>
+</footer>
+
+</div>
 </body>
 </html>

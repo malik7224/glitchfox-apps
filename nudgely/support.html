@@ -4,52 +4,129 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nudgely — Support</title>
-<meta name="description" content="Help with Nudgely, the habit tracker for Android and iPhone.">
-<link rel="stylesheet" href="../style.css">
+<meta name="description" content="Help with Nudgely, the habit tracker, on Android and iPhone / iPad.">
+<meta name="theme-color" content="#F4EFE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/apps/nudgely.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="nudgely.css">
 </head>
 <body>
-<main>
-<header><div class="logo">N</div><a href="./">Nudgely</a></header>
+<div class="wrap">
 
-<h1>Support</h1>
-<p class="muted">Help with Nudgely on Android and iPhone / iPad</p>
+<header class="top">
+  <a class="brand" href="./"><img src="../assets/apps/nudgely.png" alt="" width="40" height="40"><span>Nudgely</span></a>
+  <nav aria-label="Nudgely pages">
+    <a href="./">Home</a>
+    <a href="support.html" aria-current="page">Support</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+</header>
 
-<div class="card">
-<strong>Contact us:</strong> <a href="mailto:hello@glitchfox.co?subject=Nudgely%20support">hello@glitchfox.co</a><br>
-<span class="muted">Tell us your phone model and what happened. We usually reply within 2 working days.</span>
+<div class="hero">
+  <span class="pill"><i></i>Support</span>
+  <h1>How can we <span>help?</span></h1>
+  <p class="lede">Help with Nudgely on Android and iPhone / iPad. Most answers are below.</p>
 </div>
 
-<h2>Common questions</h2>
+<div class="help-cards">
+  <div class="help-card dark">
+    <h2>Contact us</h2>
+    <p>Tell us your phone model and what happened. We usually reply within 2 working days.</p>
+    <a class="btn" href="mailto:hello@glitchfox.co?subject=Nudgely%20support">hello@glitchfox.co <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="help-card">
+    <h2>Quick links</h2>
+    <div class="links">
+      <a href="#widgets">Add a widget <span aria-hidden="true">→</span></a>
+      <a href="#reminders">Reminders don't arrive <span aria-hidden="true">→</span></a>
+      <a href="#pro">Restore Pro <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</div>
 
-<h3>How do I add a widget?</h3>
-<p><strong>iPhone/iPad:</strong> touch and hold an empty spot on the Home Screen, tap <em>Edit › Add Widget</em>
+<p class="kicker">Common questions</p>
+<div class="faq">
+
+<details id="widgets" open>
+<summary><span class="q" style="background:var(--accent)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><path d="M17.5 14v7M14 17.5h7"/></svg></span>How do I add a widget?</summary>
+<div class="a">
+<p><span class="plat">iPhone/iPad</span>Touch and hold an empty spot on the Home Screen, tap <em>Edit › Add Widget</em>
 (or <em>+</em>), search for Nudgely and pick a size. For the Lock Screen, touch and hold the Lock Screen and tap
-<em>Customize</em>.<br>
-<strong>Android:</strong> touch and hold an empty spot on the home screen, tap <em>Widgets</em> and find Nudgely, or
+<em>Customize</em>.</p>
+<p><span class="plat">Android</span>Touch and hold an empty spot on the home screen, tap <em>Widgets</em> and find Nudgely, or
 use the Widgets tab inside the app.</p>
+</div>
+</details>
 
-<h3>My reminders don't arrive</h3>
+<details id="reminders">
+<summary><span class="q" style="background:#E9B10E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg></span>My reminders don't arrive</summary>
+<div class="a">
 <p>Check that notifications are allowed for Nudgely in your phone's settings, and that the reminder is switched on in
-the habit and in <em>Settings › Reminders</em>. On Android, also allow <em>Alarms &amp; reminders</em> for on-time
+the habit and in <em>Settings › Reminders</em>.</p>
+<p><span class="plat">Android</span>Also allow <em>Alarms &amp; reminders</em> for on-time
 delivery and turn off battery restrictions for Nudgely.</p>
+</div>
+</details>
 
-<h3>I bought Pro but don't see it</h3>
+<details id="pro">
+<summary><span class="q" style="background:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 16.6 6.7 19.5l1.1-6L3.4 9.3l6-.8z"/></svg></span>I bought Pro but don't see it</summary>
+<div class="a">
 <p>Open <em>Settings › Nudgely Pro</em> and tap <em>Restore purchase</em>. Make sure you're signed in with the same
 Google or Apple account you bought it with.</p>
+</div>
+</details>
 
-<h3>How do I cancel the yearly plan?</h3>
-<p><strong>iPhone/iPad:</strong> <em>Settings › your name › Subscriptions › Nudgely</em>.<br>
-<strong>Android:</strong> <em>Google Play › Profile › Payments &amp; subscriptions › Subscriptions</em>.<br>
-Cancel at least 24 hours before it renews.</p>
+<details id="cancel">
+<summary><span class="q" style="background:var(--sky)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span>How do I cancel the yearly plan?</summary>
+<div class="a">
+<p><span class="plat">iPhone/iPad</span><em>Settings › your name › Subscriptions › Nudgely</em></p>
+<p><span class="plat">Android</span><em>Google Play › Profile › Payments &amp; subscriptions › Subscriptions</em></p>
+<p>Cancel at least 24 hours before it renews.</p>
+</div>
+</details>
 
-<h3>How do I move my habits to a new phone?</h3>
+<details id="move">
+<summary><span class="q" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="8" height="15" rx="2"/><rect x="14" y="4" width="8" height="15" rx="2"/><path d="M10 11.5h4M12.5 10l1.5 1.5-1.5 1.5"/></svg></span>How do I move my habits to a new phone?</summary>
+<div class="a">
 <p>With Pro, use <em>Settings › Backup &amp; restore</em> to save an encrypted backup file, then restore it on the new
 phone. Backups work between Android and iPhone. Keep your passphrase safe — we can't recover it.</p>
+</div>
+</details>
 
-<h3>Does Nudgely need an account?</h3>
+<details id="account">
+<summary><span class="q" style="background:#3FA35B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.3 8.3-8 9-4.7-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg></span>Does Nudgely need an account?</summary>
+<div class="a">
 <p>No. There's no sign-up, and your habits stay on your device. See the <a href="privacy.html">privacy policy</a>.</p>
+</div>
+</details>
 
-<footer><a href="./">Nudgely</a><a href="privacy.html">Privacy Policy</a></footer>
-</main>
+</div>
+
+<div class="contact">
+  <div>
+    <h2>Still stuck?</h2>
+    <p>Write to us. We usually reply within 2 working days.</p>
+  </div>
+  <a class="btn" href="mailto:hello@glitchfox.co?subject=Nudgely%20support">hello@glitchfox.co <span aria-hidden="true">→</span></a>
+</div>
+
+<footer>
+  <span>© 2026 GlitchFox · Nudgely</span>
+  <nav aria-label="Footer">
+    <a href="./">Nudgely</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="../">GlitchFox</a>
+  </nav>
+</footer>
+
+</div>
+<script>
+// Opening a quick link opens its question.
+function openFromHash(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS')d.open=true}
+window.addEventListener('hashchange',openFromHash);openFromHash();
+</script>
 </body>
 </html>
